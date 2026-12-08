@@ -53,15 +53,13 @@ DPXJS collects every script a page loads, parses it with a real **AST parser (Ac
 
 ## 📦 Installation
 
-Firefox **115+**.
-
-### ⚡ Easiest method: install from Firefox Add-ons
-
-Install DPXJS directly from the official Firefox Add-ons store:
+### ⚡ Download from Firefox Add-ons (easiest method)
 
 👉 **[https://addons.mozilla.org/en-US/firefox/addon/dpxjs/](https://addons.mozilla.org/en-US/firefox/addon/dpxjs/)**
 
 I hope you're satisfied with it. Wishing you better bug bounty results than ever, and lots of bounties! 💜
+
+Requires Firefox **115+**.
 
 ### 🛠️ Manual installation (temporary add-on)
 
