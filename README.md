@@ -27,6 +27,14 @@ Proven DOM XSS flows, leaked secrets and hidden endpoints.
   <img src="screen.png" alt="DPXJS screenshot" width="900" />
 </p>
 
+<p align="center">
+  <a href="https://addons.mozilla.org/en-US/firefox/addon/dpxjs/">
+    <img src="https://img.shields.io/badge/Download%20for-Firefox-ff7a1a?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Download for Firefox" />
+  </a>
+  <br />
+  <a href="https://addons.mozilla.org/en-US/firefox/addon/dpxjs/">https://addons.mozilla.org/en-US/firefox/addon/dpxjs/</a>
+</p>
+
 ---
 
 ## 📖 About
